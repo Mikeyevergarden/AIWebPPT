@@ -130,11 +130,10 @@ button {
 
 .cover-slide .copy-panel.cover-center {
   align-items: center;
-  justify-content: end;
+  justify-content: center;
   padding-top: clamp(80px, 10vh, 130px);
   padding-bottom: clamp(118px, 17vh, 190px);
   text-align: center;
-  transform: translateY(-3vh);
 }
 
 .label {
@@ -709,6 +708,7 @@ button {
   max-width: 1040px;
   color: var(--white);
   text-shadow: var(--outline-black);
+  white-space: nowrap;
 }
 
 .thanks-content .subline {

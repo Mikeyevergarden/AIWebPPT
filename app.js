@@ -123,7 +123,7 @@ const slides = [
     theme: "dark",
     number: "13",
     label: "THANK YOU",
-    title: "答辩结束，感谢聆听",
+    title: "答辩结束 感谢聆听",
     subtitle: "AI落地服务的价值，不止是把工具交到客户手里，而是让客户真正用起来、持续用下去。",
     line: "Q&A"
   }
